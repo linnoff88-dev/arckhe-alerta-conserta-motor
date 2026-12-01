@@ -1,6 +1,6 @@
 # Alarme dos Erros — audita e propõe o conserto
 
-[![alerta-conserta-motor](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-alerta-conserta-motor/guia/)
+[![alerta-conserta-motor](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-alerta-conserta-motor/guia/index.html)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -116,4 +116,4 @@ Uma pasta com `pedido.txt`, `entrada.json` (opcional) e `oculto/checar.py`, que 
 
 ## Licença
 
-MIT · grátis no [https://linnoff88-dev.github.io/arckhe-alerta-conserta-motor](https://linnoff88-dev.github.io/arckhe-alerta-conserta-motor/guia/), direto na internet.
+MIT · grátis no [https://linnoff88-dev.github.io/arckhe-alerta-conserta-motor](https://linnoff88-dev.github.io/arckhe-alerta-conserta-motor/guia/index.html), direto na internet.
