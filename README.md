@@ -116,4 +116,4 @@ Uma pasta com `pedido.txt`, `entrada.json` (opcional) e `oculto/checar.py`, que 
 
 ## Licença
 
-MIT · grátis no [https://linnoff88-dev.github.io/arckhe-alerta-conserta-motor](https://linnoff88-dev.github.io/arckhe-alerta-conserta-motor), direto na internet.
+MIT · grátis no [https://linnoff88-dev.github.io/arckhe-alerta-conserta-motor](https://linnoff88-dev.github.io/arckhe-alerta-conserta-motor/guia/), direto na internet.
