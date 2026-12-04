@@ -1,6 +1,6 @@
 # Alarma de Errores — audita y propone el arreglo
 
-[![alerta-conserta-motor](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-alerta-conserta-motor/guia/es/)
+[![alerta-conserta-motor](https://linnoff88-dev.github.io/arckhe-alerta-conserta-motor/guia/)](https://linnoff88-dev.github.io/arckhe-alerta-conserta-motor/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -111,8 +111,8 @@ Una carpeta con `pedido.txt`, `entrada.json` (opcional) y `oculto/checar.py`, qu
 
 ## Se combina con
 
-- [agente-que-aprende](https://github.com/linnoff88-dev/agente-que-aprende): convierte una lección en un gancho que bloquea el comando incorrecto (la etapa «bloqueo»).
-- [SIL Loop R](https://github.com/linnoff88-dev/sil-loop-r): puerta humana para convertir una lección en una regla.
+- [agente-que-aprende](https://github.com/linnoff88-dev/arckhe-agente-que-aprende): convierte una lección en un gancho que bloquea el comando incorrecto (la etapa «bloqueo»).
+- [SIL Loop R](https://github.com/linnoff88-dev/arckhe-sil-loop-r): puerta humana para convertir una lección en una regla.
 
 ## Licencia
 

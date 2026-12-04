@@ -111,8 +111,8 @@ Uma pasta com `pedido.txt`, `entrada.json` (opcional) e `oculto/checar.py`, que 
 
 ## Combina com
 
-- [agente-que-aprende](https://github.com/linnoff88-dev/agente-que-aprende): transforma uma lição em gancho que bloqueia o comando errado (o degrau "trava").
-- [SIL Loop R](https://github.com/linnoff88-dev/sil-loop-r): portão humano para lição virar regra.
+- [agente-que-aprende](https://github.com/linnoff88-dev/arckhe-agente-que-aprende): transforma uma lição em gancho que bloqueia o comando errado (o degrau "trava").
+- [SIL Loop R](https://github.com/linnoff88-dev/arckhe-sil-loop-r): portão humano para lição virar regra.
 
 ## Licença
 
